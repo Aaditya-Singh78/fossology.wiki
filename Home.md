@@ -8,7 +8,7 @@ This Wiki serves as documentation for the **Google Summer of Code (GSoC) project
 ## Aim
 The goal of this project was to either improve the existing scheduler or replace it with a more modern, off-the-shelf (OTS) solution, while ensuring that Fossology continues to support the extensive license compliance tasks it is known for.
 
-## Why Was This Required?
+### Why Was This Required?
 
 The current scheduler design had several critical limitations:
 
@@ -18,7 +18,7 @@ The current scheduler design had several critical limitations:
 
 + **Mutual Exclusivity Problems**: The current design does not handle agent mutual exclusivity effectively. Jobs that should not block other agents end up creating bottlenecks, leading to inefficiencies and delays in task execution.
 
-## Proposed Solution
+### Proposed Solution
 
 To solve these issues, the project explored two potential solutions:
 
@@ -26,7 +26,7 @@ To solve these issues, the project explored two potential solutions:
 
 + **Exploring Off-the-Shelf (OTS) Solutions**: Considering modern scheduling libraries that could replace the existing scheduler with a more efficient and maintainable solution, thus addressing long-standing performance and scalability issues.
 
-### Table of Contents
+## Table of Contents
 1. [Introduction](https://github.com/Aaditya-Singh78/fossology/wiki/_new#)
 2. [Current Scenario of Fossology's Scheduler](https://github.com/Aaditya-Singh78/fossology/wiki/_new#)
 3. [Proposed Solution: Redesigning the Queue](https://github.com/Aaditya-Singh78/fossology/wiki/_new#)
@@ -34,7 +34,7 @@ To solve these issues, the project explored two potential solutions:
 5. [Limitations](https://github.com/Aaditya-Singh78/fossology/wiki/_new#)
 6. [Potential Improvements](https://github.com/Aaditya-Singh78/fossology/wiki/_new#)
 
-### Key Takeaways
+## Key Takeaways
 1. Removing maintainability issues with legacy code.
 2. Improving performance bottlenecks.
 3. Handling mutual exclusivity more effectively.
