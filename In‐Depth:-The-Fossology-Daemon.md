@@ -48,3 +48,13 @@ The scheduler used a Linear Priority Queue for task management. This system foll
 <p align="center">
   <img src="https://github.com/user-attachments/assets/4ba44f78-036a-49de-8353-d96ee84a7abb" alt="Scheduler Linear Queue">
 </p>
+
+The Linear Priority Queue was at the heart of the old scheduler system. Here's how it worked:
+
++ **Client/User Submissions**: Users would submit tasks via the web or CLI. These tasks were placed in the linear queue, awaiting execution by the scheduler.
+
++ **Scheduler**: The scheduler retrieved jobs from the queue and assigned them to the Main Thread. The main thread was responsible for job creation, data allocation, and event management.
+
++ **Communication Thread**: The communication thread managed the spawning of individual threads for each agent. Each agent processed a specific task, but because of the linear queue, even tasks that could be executed concurrently were sometimes blocked by other tasks in the queue.
+
++ **Agents**: Each agent operated in its own thread, handling tasks such as license scanning, analysis, and reporting. The agents would communicate with the scheduler to ensure tasks were executed in the correct order.
