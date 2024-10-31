@@ -1,4 +1,4 @@
-# Introduction: Go's Scheduler
+# Introduction
 
 The Go Scheduler, offers efficient concurrency management through lightweight Go-routines. Go-routines are user-space threads, which are lighter, faster to create, and more memory-efficient than traditional OS threads. The Go Scheduler operates by distributing Go-routines across kernel threads, using multiplexing to manage concurrent tasks seamlessly.
 
@@ -9,7 +9,7 @@ The Go Scheduler, offers efficient concurrency management through lightweight Go
 
 ![image](https://github.com/user-attachments/assets/629f0315-0f52-4297-b9f2-e35610238c41)
 
-## How the Go Scheduler Operates? 
+## Working Mechanism
 
 The Go Scheduler works by dynamically redistributing Go-routines to optimize system performance and balance loads.
 
@@ -21,7 +21,7 @@ The Go Scheduler works by dynamically redistributing Go-routines to optimize sys
 + **Channel-Based Scheduling**: The scheduler uses channels to streamline Go-routine communication, enabling it to create and manage Go-routines based on 
   real-time demands.
 
-### Multiplexing Go-routines onto Kernel Threads
+### Multiplexing: Go-routines
 
 Go’s scheduler uses a multiplexing strategy to distribute Go-routines across kernel threads, improving resource management without overwhelming the system.
 
@@ -34,7 +34,7 @@ Go’s scheduler uses a multiplexing strategy to distribute Go-routines across k
 ![image](https://github.com/user-attachments/assets/949de93c-4704-4dbc-86e7-36c568033f1a)
 ![image](https://github.com/user-attachments/assets/a4d99536-2ca5-40d7-87ad-f137053cdccf)
 
-### Concurrency and Limitations in the Go Scheduler
+## Limitations
 
 While Go’s scheduler provides robust concurrency and parallelism, certain limitations affect its performance.
 
@@ -43,7 +43,7 @@ While Go’s scheduler provides robust concurrency and parallelism, certain limi
 + **Handoff Mechanism and Preemption**: To prevent blockages, Go uses a handoff mechanism to transfer a Go-routine from one thread to another, with a 
   preemption feature via Sysmon that monitors and interrupts long-running tasks to maintain performance balance.
 
-## Architectural Shift: **[MLFQ](https://en.wikipedia.org/wiki/Multilevel_feedback_queue)**
+# Architectural Shift: **[MLFQ](https://en.wikipedia.org/wiki/Multilevel_feedback_queue)**
 
 ![output (16)](https://github.com/user-attachments/assets/5c95963f-c24b-4d4c-8c6c-51e612249b4d)
 
