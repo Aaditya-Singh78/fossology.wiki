@@ -25,7 +25,7 @@ The scheduler uses a multi-threaded approach to handle job scheduling and execut
 + **Error Handling Mechanism**: Handles execution errors to maintain system stability and prevent failures from affecting the entire system.
 + **Resource Allocation**: Allocates resources across jobs and threads to minimize contention and maximize efficiency.
 
-### Limitations: Current C-Based Scheduler Implementation
+### Limitations
 
 + **Lack of Exception Handling**: C lacks built-in support for exception handling, making the code more challenging to read and prone to errors.
 
