@@ -9,7 +9,7 @@ The Go Scheduler, offers efficient concurrency management through lightweight Go
 
 ![image](https://github.com/user-attachments/assets/629f0315-0f52-4297-b9f2-e35610238c41)
 
-## How the Go Scheduler Operates ? 
+## How the Go Scheduler Operates? 
 
 The Go Scheduler works by dynamically redistributing Go-routines to optimize system performance and balance loads.
 
