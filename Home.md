@@ -1,5 +1,5 @@
 
-# Introduction to FOSSology: A Comprehensive License Compliance Toolkit
+# Introduction: FOSSology
 
 FOSSology is an open-source software system and toolkit designed for license compliance. As a toolkit, it allows you to perform license, copyright, and export control scans via the command line. As a system, it includes a database and web interface to support a compliance workflow. The license, copyright, and export scanners offer tools to assist in compliance efforts. 
 
@@ -8,7 +8,8 @@ FOSSology is an open-source software system and toolkit designed for license com
     <img src="https://github.com/user-attachments/assets/ce8a9ca0-c381-45ab-9aed-5e4d89705d8b" alt="Image 2" height="300" width="300">
 </p>
 
-## System Architecture: An Overview of FOSSology’s Design
+## Daemon🧛
+### System Architecture
 
 In this architecture, certain agents are dependent on others to complete operations, creating a sequence of mutually exclusive tasks. However, there are also independent agents that can operate without following this sequential process. To manage these workflows, an orchestrator, called the scheduler, serves as an interface between the database and the agent clusters.
 
@@ -32,7 +33,7 @@ The scheduler uses a multi-threaded approach to handle job scheduling and execut
 
 + **Agent Properties**: Each agent has two key properties—running instances and mutual exclusivity—that are not fully accounted for by the scheduling algorithm.
 
-## Proposed Solution: Implementing Scheduler in Go for Performance and Maintainability
+## OTS: Solution
 
 |Language |Concurrency Support |Compiled / Interpreted |Error Handling |Modularity & Distributed Compatibility |Performance & Memory Efficiency |
 |---------|--------------------|-----------------------|---------------|---------------------------------------|--------------------------------|
